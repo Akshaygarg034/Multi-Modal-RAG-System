@@ -1,0 +1,51 @@
+{"store":{
+    "device": "cpu",
+    "source": {
+        "source_type": "local",
+        "file_path": "",
+        "metadata": {}
+    },
+    "ocr_info": {
+        "ocr_type": "tesseract",
+        "tesseract_config": {
+            "psm": 3,
+            "oem": 2,
+            "language": "en"
+        },
+        "gv_config": {
+            "language": "en",
+            "feature_type": "textDetection",
+            "google_vision_api_key_path": "/home/ntlpt60/git_shift/GenAI-POC/gv.json"
+        }
+    },
+    "chunking": {
+        "model_name": "DOCLAYOUT",
+        "flag": "true"
+    },
+    "data_cleaning": {
+        "gibberish": "true",
+        "gibberish_threshold": "0.80",
+        "privacy_and_secrets": "true"
+    },
+    "embedding_model": {
+        "model_name": "Alibaba-NLP/gte-base-en-v1.5"
+    },
+    "vectordb": {
+        "collection_name": "",
+        "metric_type": "COSINE",
+        "index_type": "HNSW",
+        "delete_on_key": {}
+    }
+},
+"retrieve":{
+    "vectordb": {
+        "collection": "",
+        "top_k": 10,
+        "limit": 10,
+        "embedding_model": "Alibaba-NLP/gte-base-en-v1.5",
+        "llm_response": "false",
+        "llm_filter": "false",
+        "query": ""
+    }
+}
+}

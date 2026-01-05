@@ -1,0 +1,7 @@
+{
+  "vdb_collection_name": "my_documents",
+  "query": "find all invoices from January 2025",
+  "no_of_items_to_fetch": 10,
+  "llm_response_filter": "false",
+  "sessionid": ""
+}

@@ -1,0 +1,11 @@
+**__pycache__
+Data_Model
+Models_Data/
+client_code/metadata_tracker/
+client_code/results
+meta_generator.py
+metadata_tracker/
+test.py
+test/
+client_code/retrieve.out
+client_code/store.out

@@ -1,0 +1,11 @@
+{
+  "file_path": "/path/to/your/document.pdf  OR  /path/to/your/folder/",
+  "vdb_collection_name": "my_documents",
+  "metadata": {
+    "author": "John Doe",
+    "category": "invoices",
+    "department": "finance",
+    "date": "2025-01-15"
+  },
+  "delete_on_key": {}
+}
