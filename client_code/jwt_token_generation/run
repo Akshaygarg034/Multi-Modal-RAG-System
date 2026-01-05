@@ -1,0 +1,10 @@
+CONFIG_FILE_PATH=".env" uvicorn token_generator:app --host 0.0.0.0 --port 7001 --timeout-keep-alive 36000 --workers 1
+
+SECRET_KEY = "AKQlxWvC6H1ixZpi4iZsIUzXaw5tHlA5WWLumOxfONw"
+ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRE_MINUTES = "1440"
+MESSAGE_TOKEN = "SYSTEM_TOKEN"
+PRIVATE_KEY = asd
+
+python pem_file_generator.py
+
